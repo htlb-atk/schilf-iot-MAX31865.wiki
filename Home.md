@@ -6,7 +6,7 @@ Die integrierte Schaltung MAX31865.pdf wandelt ein Widerstandsverhältnis in ein
 ### Adafruit Interface Board
 Wir verwenden das Interface Board "Adafruit PT100 RTD Temperature Sensor Amplifier - MAX31865". Das Board ist unter anderem mit einem MAX31865 und einem Referenzwiderstand mit 430 Ohm bestückt.  
 [adafruit-max31865-rtd-pt100-amplifier.pdf](https://github.com/htlb-atk/schilf-iot-MAX31865/files/1536759/adafruit-max31865-rtd-pt100-amplifier.pdf)  
-Die Kommunikation mit dem LoPy erfolgt über SPI-Bus Interface.
+Die Kommunikation mit dem LoPy erfolgt über [SPI-Bus Interface](https://github.com/htlb-atk/schilf-iot-MAX31865/wiki/SPI-Bus).
 
 ### Verdrahtung LoPy - MAX31865 Interface Board
 Die Verdrahtung ist im folgenden Diagramm dargestellt.  
