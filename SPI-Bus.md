@@ -1,4 +1,4 @@
-### Eigenschaften
+### Eigenschaften (siehe auch [SPI Bus](https://de.wikipedia.org/wiki/Serial_Peripheral_Interface))
 
 * Drei gemeinsame Leitungen, an denen jeder Teilnehmer angeschlossen ist 
 ```
