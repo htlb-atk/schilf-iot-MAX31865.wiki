@@ -16,5 +16,3 @@ Die Verdrahtung ist im folgenden Diagramm dargestellt.
 ![verdrahtung lopy max31865](https://user-images.githubusercontent.com/26598013/33689652-9655e638-dae0-11e7-8c16-e2be4211efdc.png)
 
 [Verdrahtung LoPy MAX31865.pdf](https://github.com/htlb-atk/schilf-iot-MAX31865/files/1537006/Verdrahtung.LoPy.MAX31865.pdf)
-
-[[/images/Verdrahtung_LoPy_MAX31865.png|Verdrahtung LoPy]] 
